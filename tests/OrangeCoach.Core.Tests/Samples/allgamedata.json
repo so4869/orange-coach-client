@@ -1,0 +1,109 @@
+{
+  "activePlayer": {
+    "abilities": {
+      "Q": { "abilityLevel": 3, "displayName": "Sweeping Blade", "id": "YasuoQ1Wrapper" }
+    },
+    "championStats": { "abilityHaste": 0.0, "attackDamage": 112.5, "currentHealth": 1320.0, "maxHealth": 1540.0 },
+    "currentGold": 1234.5,
+    "fullRunes": {
+      "keystone": { "displayName": "Conqueror", "id": 8010 },
+      "primaryRuneTree": { "displayName": "Precision", "id": 8000 }
+    },
+    "level": 9,
+    "riotId": "OrangeMe#KR1",
+    "riotIdGameName": "OrangeMe",
+    "riotIdTagLine": "KR1",
+    "summonerName": "OrangeMe#KR1",
+    "teamRelativeColors": true
+  },
+  "allPlayers": [
+    {
+      "championName": "Lee Sin",
+      "isBot": false,
+      "isDead": false,
+      "items": [
+        { "canUse": false, "count": 1, "displayName": "Gustwalker Hatchling", "itemID": 1102, "price": 450, "slot": 0 }
+      ],
+      "level": 9,
+      "position": "JUNGLE",
+      "rawChampionName": "game_character_displayname_LeeSin",
+      "respawnTimer": 0.0,
+      "riotId": "OrangeMe#KR1",
+      "riotIdGameName": "OrangeMe",
+      "riotIdTagLine": "KR1",
+      "runes": { "keystone": { "displayName": "Conqueror", "id": 8010 } },
+      "scores": { "assists": 4, "creepScore": 88, "deaths": 1, "kills": 3, "wardScore": 7.5 },
+      "skinID": 0,
+      "summonerName": "OrangeMe",
+      "summonerSpells": {
+        "summonerSpellOne": { "displayName": "Smite" },
+        "summonerSpellTwo": { "displayName": "Flash" }
+      },
+      "team": "ORDER"
+    },
+    {
+      "championName": "Ahri",
+      "isBot": false,
+      "isDead": true,
+      "items": [],
+      "level": 10,
+      "position": "MIDDLE",
+      "respawnTimer": 12.3,
+      "riotId": "AllyFox#0001",
+      "riotIdGameName": "AllyFox",
+      "riotIdTagLine": "0001",
+      "scores": { "assists": 2, "creepScore": 120, "deaths": 2, "kills": 5, "wardScore": 3.0 },
+      "summonerName": "AllyFox",
+      "team": "ORDER"
+    },
+    {
+      "championName": "Viego",
+      "isBot": false,
+      "isDead": false,
+      "items": [
+        { "canUse": false, "count": 1, "displayName": "Blade of The Ruined King", "itemID": 3153, "price": 3200, "slot": 1 }
+      ],
+      "level": 8,
+      "position": "JUNGLE",
+      "respawnTimer": 0.0,
+      "riotId": "EnemyKing#EUW",
+      "riotIdGameName": "EnemyKing",
+      "riotIdTagLine": "EUW",
+      "scores": { "assists": 1, "creepScore": 75, "deaths": 3, "kills": 2, "wardScore": 4.0 },
+      "summonerName": "EnemyKing",
+      "team": "CHAOS"
+    }
+  ],
+  "events": {
+    "Events": [
+      { "EventID": 0, "EventName": "GameStart", "EventTime": 0.03 },
+      { "EventID": 1, "EventName": "MinionsSpawning", "EventTime": 65.0 },
+      { "EventID": 2, "EventName": "FirstBlood", "EventTime": 190.2, "Recipient": "AllyFox" },
+      {
+        "EventID": 3, "EventName": "ChampionKill", "EventTime": 190.2,
+        "KillerName": "AllyFox", "VictimName": "EnemyKing", "Assisters": ["OrangeMe"]
+      },
+      {
+        "EventID": 4, "EventName": "DragonKill", "EventTime": 420.0,
+        "KillerName": "OrangeMe", "Assisters": ["AllyFox"], "DragonType": "Fire", "Stolen": "False"
+      },
+      {
+        "EventID": 5, "EventName": "TurretKilled", "EventTime": 600.5,
+        "KillerName": "EnemyKing", "Assisters": [], "TurretKilled": "Turret_T1_C_05_A"
+      },
+      {
+        "EventID": 6, "EventName": "InhibKilled", "EventTime": 1500.0,
+        "KillerName": "AllyFox", "Assisters": ["OrangeMe"], "InhibKilled": "Barracks_T2_R1"
+      },
+      { "EventID": 7, "EventName": "Multikill", "EventTime": 1510.0, "KillerName": "AllyFox", "KillStreak": 2 },
+      { "EventID": 8, "EventName": "Ace", "EventTime": 1520.0, "Acer": "AllyFox", "AcingTeam": "ORDER" }
+    ]
+  },
+  "gameData": {
+    "gameMode": "CLASSIC",
+    "gameTime": 1525.4,
+    "mapName": "Map11",
+    "mapNumber": 11,
+    "mapTerrain": "Infernal"
+  }
+}

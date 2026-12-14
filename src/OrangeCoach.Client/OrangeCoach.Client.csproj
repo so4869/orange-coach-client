@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>orange-coach</AssemblyName>
+    <RootNamespace>OrangeCoach.Client</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- 기본 server URL은 build할 때 -p:DefaultServerUrl=https://... 로 넣는다. 넣지 않으면 비어 있고 사용자가 직접 입력한다. -->
+    <AssemblyMetadata Include="DefaultServerUrl" Value="$(DefaultServerUrl)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\OrangeCoach.Core\OrangeCoach.Core.csproj" />
+  </ItemGroup>
+
+</Project>
